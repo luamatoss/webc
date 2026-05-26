@@ -1,0 +1,88 @@
+:root{
+    --vermelho:#e51b15;
+    --vermelho70:rgba(228, 27, 21, 0.7);
+    --branco:#ffffff;
+    --branco70: rgba(255, 255, 255, 0.5);
+}
+
+
+body{
+    font-family: 'Open Sans', sans-serif;  
+
+}
+header{
+    background-color: var(--vermelho); 
+    
+}
+main{
+    margin-bottom: 120px;
+}
+nav .form-control,
+nav .form-control:focus{
+    background-color: var(--vermelho); 
+    color: var(--branco);
+    border: 1px solid var(--branco);
+    box-shadow: none;
+}
+.btn,
+.btn:active,
+.btn:focus,
+.btn:active:focus{
+    background-color: var(--vermelho); 
+    color: var(--branco);
+    border: 1px solid var(--branco);    
+}
+.badge{
+    background-color: var(--vermelho); 
+    color: var(--branco);
+    border: 1px solid var(--branco);
+}
+.btn:hover{
+    background-color: var(--branco); 
+    color: var(--vermelho);
+    border: 1px solid var(--vermelho);
+}
+.card-img-top{
+    max-height: 214.5px;
+}
+.card-title{
+    min-height: 72px;
+}
+.page-link{
+    background-color: var(--vermelho); 
+    color: var(--branco);
+    border: 1px solid var(--branco);
+    box-shadow: none;
+}
+.page-link:active,
+.page-link:focus,
+.page-link:hover{
+    background-color: var(--branco); 
+    color: var(--vermelho);
+    border: 1px solid var(--vermelho);
+    box-shadow: none;
+}
+.toast-header img{
+   width: 20px;
+   height: 20px;
+}
+footer{
+    background-color: var(--vermelho); 
+    color: var(--branco);  
+}
+a .bi{
+    color: var(--branco);
+}
+a .bi:hover{
+    color: var(--branco50);
+}
+.carousel-caption{
+    background-color: var(--vermelho70);
+    color: var(--branco);
+    border-radius: 100px;
+    text-shadow: 
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
